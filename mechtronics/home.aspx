@@ -1,15 +1,107 @@
 ﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="home.aspx.cs" Inherits="mechtronics.WebForm1" %>
 
-<!DOCTYPE html>
+<%@ Register Src="~/Header.ascx" TagName="Header" TagPrefix="uc" %>
+<%@ Register Src="~/Footer.ascx" TagName="Footer" TagPrefix="uc" %>
 
+<!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
-    <title></title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CNTD | Engineering and Technology Solutions</title>
+    <link href="css/home.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
     <form id="form1" runat="server">
-        <div>
-        </div>
+        <uc:Header ID="HeaderControl" runat="server" />
+
+        <main>
+
+
+            <section class="hero" id="home">
+                <div class="hero-inner">
+                    <div class="hero-content">
+                        <p class="eyebrow">Engineering the future</p>
+                        <h1>Smart solutions for complex challenges.</h1>
+                        <p>
+                            We combine technical expertise, innovative thinking, and reliable
+                            delivery to help organizations achieve better results.
+                        </p>
+                        <a class="hero-action" href="#services">Explore our services
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+
+
+
+            <section class="products-section" id="products">
+                <div class="products-intro">
+                    <h2>Products</h2>
+                    <p>
+                        With a full range of products that meet international certification
+            standards and systems, it is flexibly adaptable to various complex
+            scenarios.
+                    </p>
+
+                    <a class="products-button" href="#products">All Products
+                    </a>
+                </div>
+
+                <a class="product-item" href="#products">
+                    <span class="product-number">01</span>
+                    <h3>Limit switch</h3>
+                    <img src="<%= ResolveUrl("~/images/limit.png") %>"
+                        alt="Limit switch" />
+                </a>
+
+                <a class="product-item" href="#products">
+                    <span class="product-number">02</span>
+                    <h3>Sensor</h3>
+                    <img src="<%= ResolveUrl("~/images/sensor.png") %>"
+                        alt="Sensor" />
+                </a>
+
+                <a class="product-item" href="#products">
+                    <span class="product-number">03</span>
+                    <h3>Push-button<br />
+                        switch</h3>
+                    <img src="<%= ResolveUrl("~/images/switch.png") %>"
+                        alt="Push-button switch" />
+                </a>
+
+                <a class="product-item" href="#products">
+                    <span class="product-number">04</span>
+                    <h3>Intelligent<br />
+                        Instrument</h3>
+                    <img src="<%= ResolveUrl("~/images/controller.png") %>"
+                        alt="Intelligent instrument" />
+                </a>
+            </section>
+
+
+
+
+
+
+            <section class="section" id="contact">
+                <div class="section-inner">
+                    <div class="section-heading">
+                        <p class="eyebrow">Start a conversation</p>
+                        <h2>Let’s discuss your next project</h2>
+                        <p>
+                            Add your contact form, address, telephone number, and business email
+                            address here.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+
+        </main>
+
+        <uc:Footer ID="FooterControl" runat="server" />
     </form>
 </body>
 </html>

@@ -66,6 +66,13 @@
     </None>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="css\home.css" />
+    <Content Include="Footer.ascx" />
+    <Content Include="Header.ascx" />
+    <Content Include="images\controller.png" />
+    <Content Include="images\limit.png" />
+    <Content Include="images\sensor.png" />
+    <Content Include="images\switch.png" />
     <Content Include="Web.config" />
     <Content Include="home.aspx" />
   </ItemGroup>
