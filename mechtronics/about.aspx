@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>About Mechatronics Autonome</title>
+    <title>About Mechtronics Autonome</title>
 
     <link href="css/about.css" rel="stylesheet" type="text/css" />
     <link href="css/home.css" rel="stylesheet" type="text/css" />
@@ -21,7 +21,7 @@
             <section class="about-hero">
                 <div class="about-hero-inner">
                     <p class="eyebrow">About us</p>
-                    <h1>About Mechatronics Autonome</h1>
+                    <h1>About Mechtronics Autonome</h1>
                     <p>
                         Empowering Industries Through Smart Automation.
                     </p>
@@ -33,18 +33,18 @@
                     <div class="about-page-content">
                         <p class="eyebrow">Who we are</p>
 
-                        <h2>Welcome to Mechatronics Autonome</h2>
+                        <h2>Welcome to Mechtronics Autonome</h2>
 
                         <p class="about-introduction">
-                            Welcome to Mechatronics Autonome – Empowering Industries
+                            Welcome to Mechtronics Autonome – Empowering Industries
                             Through Smart Automation.
                         </p>
 
                         <p>
-                            Mechatronics Autonome is an industrial automation equipment
+                            Mechtronics Autonome is an industrial automation equipment
                             marketplace focused on providing a digital platform to
                             explore and manage a wide range of industrial automation
-                            and mechatronics products.
+                            and Mechtronics products.
                         </p>
 
                         <p>
@@ -63,7 +63,7 @@
                         <div class="about-info-card">
                             <h3>Our Mission</h3>
                             <p>
-                                To make industrial automation and mechatronics products
+                                To make industrial automation and Mechtronics products
                                 accessible through a reliable and user-friendly digital
                                 marketplace.
                             </p>

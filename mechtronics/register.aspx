@@ -7,7 +7,7 @@
 <head runat="server">
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Register | Mechatronics Autonome</title>
+    <title>Register | Mechtronics Autonome</title>
     <link href="css/home.css" rel="stylesheet" type="text/css" />
     <link href="css/register.css" rel="stylesheet" type="text/css" />
 </head>
@@ -21,7 +21,7 @@
                     <p class="eyebrow">Create account</p>
                     <h1>Register with us</h1>
                     <p>
-                        Create your Mechatronics Autonome marketplace account.
+                        Create your Mechtronics Autonome marketplace account.
                     </p>
                 </div>
 

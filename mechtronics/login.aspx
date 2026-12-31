@@ -7,7 +7,7 @@
 <head runat="server">
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Login | Mechatronics Autonome</title>
+    <title>Login | Mechtronics Autonome</title>
     <link href="css/home.css" rel="stylesheet" type="text/css" />
     <link href="css/login.css" rel="stylesheet" type="text/css" />
 </head>
@@ -21,7 +21,7 @@
                     <p class="eyebrow">Welcome back</p>
                     <h1>Sign in to your account</h1>
                     <p>
-                        Access your Mechatronics Autonome marketplace account.
+                        Access your Mechtronics Autonome marketplace account.
                     </p>
                 </div>
 
